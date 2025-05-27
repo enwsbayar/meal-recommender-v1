@@ -13,16 +13,17 @@ Bu proje, kullanıcıların geçmişteki yemek puanlamalarına göre yeni yemekl
 
 | user_id | meal_id | rating |
 | ------- | ------- | ------ |
-| 1       | 101     | 5      |
-| 2       | 103     | 4      |
-| 1       | 102     | 3      |
+| 1       |1        | 5      |
+| 2       |2        | 4      |
+| 1       |3        | 3      |
 
 ## 🛠️ Kurulum
 
 ### 1. Repositoyu Klonlayın
 
 ```bash
-git clone https://github.com/kullaniciadi/meal-recommender.git
+git clone https://github.com/kullaniciadi/meal-recommender.git---
+-
 cd meal-recommender
 ```
 
