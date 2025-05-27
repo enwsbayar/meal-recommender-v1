@@ -47,18 +47,19 @@ Tarayıcıda aç: [http://127.0.0.1:5000](http://127.0.0.1:5000)
 
 ```
 meal-recommender/
-├── foodRecommender.ipynb
-├── excelConverter.ipynb
-├── Data/
-│   └── raw_data.csv
-│   └── data.xlsx
-├── templates/
-│   └── form.html
-│   └── recommend.html
-│   └── result.html
-├── static/
-│   └── style.css
-│   └── result.css
-│   └── recommend.css
+├── mealRecommender.zip
+│  ├── foodRecommender.ipynb
+│  └── excelConverter.ipynb
+└──── Data/
+│     ├── raw_data.csv
+│     └── data.xlsx
+└──── templates/
+│     ├── form.html
+│     ├── recommend.html
+│     └── result.html
+└──── static/
+│     ├── style.css
+│     ├── result.css
+│     └── recommend.css
 └── README.md
 ```
